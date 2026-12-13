@@ -103,6 +103,14 @@ const predefinedIconPacks = {
     downloadLink:
       'https://github.com/primer/octicons/archive/refs/tags/v19.8.0.zip',
   },
+  /** @source https://github.com/maximusmaximus/xeroemoji */
+  xeroEmoji: {
+    name: 'xero-emoji',
+    displayName: 'Xero Emoji',
+    path: 'xeroemoji/svg/',
+    downloadLink:
+      'https://github.com/maximusmaximus/xeroemoji/releases/download/1.1.1/xeroemoji-svg.zip',
+  },
 } as { [key: string]: PredefinedIconPack };
 
 /**
